@@ -1,0 +1,8 @@
+## Interface: 120000 120001
+## Title: RCLootCouncil - SessionExport
+## Notes: Exportiert die aktuelle Loot-Session als JSON in ein Copy-Fenster
+## Author: Legazy
+## Version: 1.0
+## Dependencies: RCLootCouncil
+
+core.lua
